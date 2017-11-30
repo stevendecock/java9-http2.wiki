@@ -3,8 +3,11 @@
 ## What does this new feature do?
 - Add new and fancy builder api
 - Support multiplexing -- multiple connections at once
-- Push requests
 - Async API
+- Push requests
+
+![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/cbf9347f-24a2-4634-8a14-36ff95725dd6/normal-server-response.png)
+![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/1bade7c5-f0b3-489f-b92d-82cac3067acc/server-push-response.png)
 
 ## What are the benefits/disadvantages?
 Benefits:
