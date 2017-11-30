@@ -1,12 +1,12 @@
 # Java 9 Http 2 bevindingen
 
-##What does this new feature do?
+## What does this new feature do?
 - Add new and fancy builder api
 - Support multiplexing -- multiple connections at once
 - Push requests
 - Async API
 
-##What are the benefits/disadvantages?
+## What are the benefits/disadvantages?
 Benefits:
 - Easier in use
 - fluent API
@@ -34,9 +34,9 @@ System.out.println(httpResponse.body()); //Output the body of the response
 
 ##
 
-##Do you like the feature?
-##Will you use it on your project?
-##What are the reasons you won’t be using it?
+## Do you like the feature?
+## Will you use it on your project?
+## What are the reasons you won’t be using it?
 
 
 
