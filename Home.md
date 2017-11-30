@@ -35,9 +35,14 @@ System.out.println(httpResponse.body()); //Output the body of the response
 ##
 
 ## Do you like the feature?
+Yes, it looks promising.
+Using the HTTP client library directly is not really used a lot. Usually we write servers exposing HTTP endpoints.
+Server to server communication is usually handled using a library like Spring.
+
 ## Will you use it on your project?
 ## What are the reasons you won’t be using it?
 
 
-
-
+## Resources
+- https://blog.idrsolutions.com/2017/05/why-http2-client-in-java-9-is-important/
+- https://labs.consol.de/development/2017/03/14/getting-started-with-java9-httpclient.html
