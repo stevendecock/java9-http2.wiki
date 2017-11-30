@@ -40,8 +40,10 @@ Using the HTTP client library directly is not really used a lot. Usually we writ
 Server to server communication is usually handled using a library like Spring.
 
 ## Will you use it on your project?
-## What are the reasons you won’t be using it?
+Yes when/if we upgrade to java 9. And need to get resources via HTTP from a server that serves over HTTP2.
 
+## What are the reasons you won’t be using it?
+If it is packaged in another library, we will probably only use it indirectly.
 
 ## Resources
 - https://blog.idrsolutions.com/2017/05/why-http2-client-in-java-9-is-important/
